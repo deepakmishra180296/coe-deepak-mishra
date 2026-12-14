@@ -1,6 +1,6 @@
 # Part 1 · Day 1: Why accessibility matters in a healthcare app
 
-**Date completed:** 14 Dec 2026 · **Time spent:** 4-5 hrs
+**Date completed:** 14 Dec 2026 · **Time spent:** 4-5 hr
 
 ## Success criteria
 

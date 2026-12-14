@@ -1,16 +1,35 @@
-# COE: Deepak Mishra
+# COE:  Mobile QA
 
-**Track:**  Mobile - QA
-**Start date:** 14 Dec 2026
+This repository is my learning planner for Mobile QA. Each COE day has its own Markdown file with the success criteria, key learnings, exercises and reflection. Git history tracks how the work changes over time.
+
+**Track:** Mobile QA  
+**Start date:** 2026-12-14
 
 ## Day index
 
-| Part | Day | Topic | File |
-| --- | --- | --- | --- |
-| 1 | 1 | Why accessibility matters in a healthcare| [Day 1](part-1/day-01-why-accessibility-matters.md) |
+| Part | Day | Topic | Date completed | File |
+| --- | --- | --- | --- | --- |
+| 1 | 1 | Why accessibility matters in a healthcare app | 2026-12-14 | [Day 1](part-1/day-01-why-accessibility-matters.md) |
 
-## Layout
+## Repository structure
 
-- `part-<n>/`: one Markdown file per day
-- `part-<n>/assets/`: screenshots, diagrams and exported sheets
-- `code/`: exercises that involve code
+```
+README.md                  # track, start date and day index
+part-<n>/
+  day-<nn>-<short-topic>.md   # one file per day
+  assets/                  # screenshots, diagrams and exported sheets
+code/                      # exercises that involve code
+```
+
+## Adding a day
+
+1. Create `part-<n>/day-<nn>-<short-topic>.md` using the COE day file template.
+2. Fill in every section, with evidence for each success criterion.
+3. Add a row to the day index above.
+4. Commit and push before marking the day complete on the dashboard.
+
+## Tracking changes
+
+- Each day's work is committed as it is done, so the commit history shows progress.
+- Changes made after a review are noted in that file's **Changes after review** section.
+- Files already linked on the dashboard are not renamed or moved.
