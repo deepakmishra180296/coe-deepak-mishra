@@ -9,7 +9,8 @@ This repository is my learning planner for Mobile QA. Each COE day has its own M
 
 | Part | Day | Topic | Date completed | File |
 | --- | --- | --- | --- | --- |
-| 1 | 1 | Why accessibility matters in a healthcare app | 2026-12-14 | [Day 1](part-1/day-01-why-accessibility-matters.md) |
+| 1 | 1 | Why accessibility matters in a healthcare app | 14 Dec 2026 | [Day 1](part-1/day-01-why-accessibility-matters.md) |
+| 1  | 2  | Mobile testing fundamentals                                              | 16  Dec 2026           | [Day 2](part-1/day-02-mobile-testing-fundamentals.md)                                                    |
 
 ## Repository structure
 
