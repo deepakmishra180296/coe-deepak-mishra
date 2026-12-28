@@ -1,0 +1,22 @@
+The following is a list of opportunities to improve the accessibility of Wonderous. Each item corresponds to an outlined area on the attached screenshot.
+
+Item type label
+[0,714][146,2142]
+This item's content description might contain unnecessary text.
+This item's content description, "Photo 4 of 25. Tap to focus.", contains the action "tap".
+
+Item type label
+[218,714][1062,2142]
+This item's content description might contain unnecessary text.
+This item's content description, "Photo 5 of 25. Tap to open fullscreen view.", contains the action "tap".
+
+Item type label
+[0,2214][146,2856]
+This item's content description might contain unnecessary text.
+This item's content description, "Photo 9 of 25. Tap to focus.", contains the action "tap".
+
+Item type label
+[218,2214][1062,2856]
+This item's content description might contain unnecessary text.
+This item's content description, "Photo 10 of 25. Tap to focus.", contains the action "tap".
+

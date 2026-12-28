@@ -1,0 +1,27 @@
+The following is a list of opportunities to improve the accessibility of Wonderous. Each item corresponds to an outlined area on the attached screenshot.
+
+Touch target
+[0,348][1280,468]
+Consider making this clickable item larger.
+This item's height is 40dp. Consider making the height of this touch target 48dp or larger.
+
+Image contrast
+[531,842][749,1337]
+Consider increasing the contrast ratio between this image's foreground and background.
+The image's contrast ratio is 1.27. This ratio is based on an estimated foreground color of #312E2B and an estimated background color of #1E1B18. Consider increasing this ratio to 3.00 or greater.
+
+Image contrast
+[152,1838][370,2333]
+Consider increasing the contrast ratio between this image's foreground and background.
+The image's contrast ratio is 1.66. This ratio is based on an estimated foreground color of #43403D and an estimated background color of #1E1B18. Consider increasing this ratio to 3.00 or greater.
+
+Image contrast
+[531,1838][749,2333]
+Consider increasing the contrast ratio between this image's foreground and background.
+The image's contrast ratio is 1.27. This ratio is based on an estimated foreground color of #312E2B and an estimated background color of #1E1B18. Consider increasing this ratio to 3.00 or greater.
+
+Image contrast
+[910,1838][1128,2333]
+Consider increasing the contrast ratio between this image's foreground and background.
+The image's contrast ratio is 1.27. This ratio is based on an estimated foreground color of #312E2B and an estimated background color of #1E1B18. Consider increasing this ratio to 3.00 or greater.
+

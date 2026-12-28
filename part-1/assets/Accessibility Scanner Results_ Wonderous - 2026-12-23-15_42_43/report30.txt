@@ -1,0 +1,7 @@
+The following is a list of opportunities to improve the accessibility of Wonderous. Each item corresponds to an outlined area on the attached screenshot.
+
+Unexposed Text
+[969,1245][1280,1383]
+Possible text detected: 2200 CE
+Ensure this item's accessibility label includes its visible text.
+

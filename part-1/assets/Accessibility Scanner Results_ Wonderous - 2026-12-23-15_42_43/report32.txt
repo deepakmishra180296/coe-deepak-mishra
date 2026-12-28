@@ -1,0 +1,12 @@
+The following is a list of opportunities to improve the accessibility of Wonderous. Each item corresponds to an outlined area on the attached screenshot.
+
+Item descriptions
+[1088,180][1232,324]
+Multiple items have the same description.
+This clickable item's speakable text: "Open global timeline" is identical to that of 1 other item(s).
+
+Unexposed Text
+[1088,180][1232,324]
+Possible text detected: On9
+Ensure this item's accessibility label includes its visible text.
+

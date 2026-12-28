@@ -1,0 +1,6 @@
+The following is a list of opportunities to improve the accessibility of Wonderous. Each item corresponds to an outlined area on the attached screenshot.
+
+Item label
+[96,1584][1184,2856]
+This item may not have a label readable by screen readers.
+

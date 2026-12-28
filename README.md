@@ -14,6 +14,7 @@ This repository is my learning planner for Mobile QA. Each COE day has its own M
 | 1 | 3 | Mobile test design and exploratory testing | _18 Dec 2026_ | [Day 3](part-1/day-03-mobile-test-design-exploratory-testing.md) |
 | 1 | 4 | Accessibility standards for mobile apps | _20 Dec 2026_ | [Day 4](part-1/day-04-accessibility-standards-for-mobile-apps.md) |
 | 1  | 5  | Screen reader and assistive settings testing                                        | _22 Dec 2026_              | [Day 5](part-1/day-05-screen-reader-assistive-settings-testing.md)                                                                  |
+| 1   | 6   | Mobile a11y tools and writing a11y bug reports                                                                                    | _23 Dec 2026_                           | [Day 6](part-1/day-06-mobile-a11y-tools-and-bug-reports.md)                                                                                                                                    |
 
 ## Repository structure
 

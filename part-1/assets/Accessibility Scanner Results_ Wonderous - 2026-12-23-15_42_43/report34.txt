@@ -1,0 +1,12 @@
+The following is a list of opportunities to improve the accessibility of Wonderous. Each item corresponds to an outlined area on the attached screenshot.
+
+Unexposed Text
+[179,1707][1101,1917]
+Possible text detected: Dg Explore the timeline
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+[179,1920][1101,2130]
+Possible text detected: Do View your collection
+Ensure this item's accessibility label includes its visible text.
+
