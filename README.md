@@ -15,6 +15,7 @@ This repository is my learning planner for Mobile QA. Each COE day has its own M
 | 1 | 4 | Accessibility standards for mobile apps | _20 Dec 2026_ | [Day 4](part-1/day-04-accessibility-standards-for-mobile-apps.md) |
 | 1  | 5  | Screen reader and assistive settings testing                                        | _22 Dec 2026_              | [Day 5](part-1/day-05-screen-reader-assistive-settings-testing.md)                                                                  |
 | 1   | 6   | Mobile a11y tools and writing a11y bug reports                                                                                    | _23 Dec 2026_                           | [Day 6](part-1/day-06-mobile-a11y-tools-and-bug-reports.md)                                                                                                                                    |
+| 1 | 7 | Mobile test automation in Flutter: Dart and integration_test | _29 Dec 2026_ | [Day 7](part-1/day-07-flutter-test-automation-dart-integration-test.md) |
 
 ## Repository structure
 
@@ -23,7 +24,8 @@ README.md                  # track, start date and day index
 part-<n>/
   day-<nn>-<short-topic>.md   # one file per day
   assets/                  # screenshots, diagrams and exported sheets
-code/                      # exercises that involve code
+code/                      # exercises that involve code, for example wonderous-smoke-test/ (Day 2)
+                           # and wonderous-integration-test/ (Day 7)
 ```
 
 ## Adding a day
